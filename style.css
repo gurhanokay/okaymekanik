@@ -1,0 +1,95 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
+}
+
+header, footer {
+  background-color: #004080;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+main {
+  margin: 20px auto;
+  max-width: 800px;
+  background-color: white;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+nav {
+  text-align: center;
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+/* Menü linklerine hover efekti */
+nav a:hover {
+  color: #ffcc00;
+  transition: color 0.3s ease;
+}
+
+/* Ana başlık ve alt başlık stilleri */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #004080;
+  margin-top: 0;
+}
+
+/* Liste stilleri */
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Footer metni biraz daha küçük ve açık renk */
+footer p {
+  font-size: 0.9rem;
+  color: #cccccc;
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;  /* Beyaz renk yapalım, koyu arka planda görünsün */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+nav a:hover {
+  color: #ffcc00;  /* Altın sarısı hover rengi */
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+/* Mobil için responsive ayar */
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    font-size: 1.2rem;
+  }
+
+  .logo {
+    font-size: 1.5rem;
+  }
+}
